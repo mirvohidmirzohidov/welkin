@@ -1,0 +1,58 @@
+[
+    {
+        "id": 1,
+        "title": "Apollon *Inverter",
+        "price": "5720000 ",
+        "image": "/assets/apollon.png",
+        "center": false
+    },
+    {
+        "id": 2,
+        "title": "Apollon *Inverter",
+        "price": "5720000 ",
+        "image": "/assets/vavilon.png",
+        "center": false
+    },
+    {
+        "id": 3,
+        "title": "Apollon *Inverter",
+        "price": "5720000 ",
+        "image": "/assets/nuar.png",
+        "center": false
+    },
+    {
+        "id": 4,
+        "title": "Apollon *Inverter",
+        "price": "5720000 ",
+        "image": "/assets/ataman.png",
+        "center": false
+    },
+    {
+        "id": 5,
+        "title": "Apollon *Inverter",
+        "price": "5720000 ",
+        "image": "/assets/product_img1.png",
+        "center": true
+    },
+    {
+        "id": 6,
+        "title": "Apollon *Inverter",
+        "price": "5720000 ",
+        "image": "/assets/product_img2.png",
+        "center": true
+    },
+    {
+        "id": 7,
+        "title": "Apollon *Inverter",
+        "price": "5720000 ",
+        "image": "/assets/product_img3.png",
+        "center": true
+    },
+    {
+        "id": 8,
+        "title": "Apollon *Inverter",
+        "price": "5720000 ",
+        "image": "/assets/product_img4.png",
+        "center": true
+    }
+]

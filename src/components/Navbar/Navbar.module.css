@@ -1,0 +1,87 @@
+.navbarWrapper {
+    width: 100%;
+    height: 83px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    background: linear-gradient(
+    to bottom,
+    black 0px,
+    black 70px,
+    transparent 83px
+  );
+    z-index: 9999;
+}
+
+.navbar {
+    max-width: 1440px;
+    width: 100%;
+    height: 100%;
+    margin: 0 auto;
+    border-radius: 20px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 90px;
+    padding: 0 80px;
+    align-items: center;
+    position: relative;
+}
+
+.navbar::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 80px;
+    right: 80px;
+    height: 1px;
+    background: #FFFFFF30;
+    border-radius: 20px;
+    z-index: -1;
+}
+
+.navbar * {
+    font-family: "Manrope", sans-serif;
+}
+
+.flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.links {
+    gap: 40px;
+    margin-left: 78px;
+}
+
+.links a {
+    font-size: 18px;
+    font-weight: 400;
+    color: white;
+    text-decoration: none;
+}
+
+.phone_number {
+    gap: 11px;
+}
+
+.phone_number p {
+    color: white;
+    font-size: 18px;
+    font-weight: 400;
+}
+
+.navbar button {
+    min-width: 133px;
+    height: 48px;
+    background-color: #FDB92E;
+    border-radius: 999px;
+    border: none;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: 500;
+}
+

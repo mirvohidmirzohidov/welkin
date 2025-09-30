@@ -1,0 +1,38 @@
+    [
+        {
+            "id": 1,
+            "title": "Apollon *Inverter",
+            "price": "5720000 ",
+            "oldPrice": "6000000",
+            "discount": true,
+            "image": "/assets/apollon.png",
+            "center": false
+        },
+        {
+            "id": 2,
+            "title": "Apollon *Inverter",
+            "price": "5720000 ",
+            "oldPrice": "6000000",
+            "discount": true,
+            "image": "/assets/ataman.png",
+            "center": false
+        },
+        {
+            "id": 3,
+            "title": "Apollon *Inverter",
+            "price": "5720000 ",
+            "oldPrice": "6000000",
+            "discount": true,
+            "image": "/assets/apollon.png",
+            "center": false
+        },
+        {
+            "id": 4,
+            "title": "Apollon *Inverter",
+            "price": "5720000 ",
+            "oldPrice": "6000000",
+            "discount": true,
+            "image": "/assets/ataman.png",
+            "center": false
+        }
+    ]

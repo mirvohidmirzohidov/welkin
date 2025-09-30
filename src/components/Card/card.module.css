@@ -1,0 +1,84 @@
+.card {
+    width: 294px;
+    height: fit-content;
+
+    .img_wrapper {
+        width: 100%;
+        height: 322px;
+        background-color: #0E0E0E;
+        border-radius: 16px;
+        display: flex;
+        align-items: center;
+        justify-content: flex-end;
+        position: relative;
+
+        .discount{
+            position: absolute;
+            top: 13px;
+            right: 12px;
+            width: 89px;
+            height: 34px;
+            background-color: #FB610F1F;
+            border-radius: 12px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #FB610F;
+            font-size: 18px;
+            font-weight: 400;
+        }
+
+        img {
+            width: 90%;
+        }
+    }
+
+    .card_bottom {
+        width: 100%;
+        display: flex;
+        margin-top: 10px;
+        align-items: flex-end;
+        justify-content: space-between;
+
+        .title {
+            color: white;
+            font-size: 20px;
+            font-weight: 400;
+        }
+
+        .price {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-top: 5px;
+
+            p {
+                color: #FDB92E;
+                font-size: 19px;
+                font-weight: 500;
+            }
+
+            span {
+                color: #6B6B6B;
+                font-size: 16px;
+                font-weight: 500;
+                text-decoration: line-through;
+            }
+        }
+
+        .arrow {
+            width: 45px;
+            height: 45px;
+            background-color: #0E0E0E;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            cursor: pointer;
+
+            svg {
+                transform: rotate(-30deg);
+            }
+        }
+    }
+}
